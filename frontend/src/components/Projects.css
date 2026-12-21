@@ -1,0 +1,138 @@
+
+.projects-section {
+  padding: 100px 10%;
+  background: #ffffff;
+}
+
+.projects-subtitle {
+  color: #81758d;
+  font-size: 14px;
+  margin-top: 12px;
+  letter-spacing: 0;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 50px;
+}
+
+.project-card {
+  background: #fffaff;
+  border: 1px solid #f0dafa;
+  border-radius: 22px;
+  padding: 28px;
+  position: relative;
+  overflow: hidden;
+  transition: 0.4s;
+}
+
+.project-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(
+    90deg,
+    #9333ea,
+    #ec4899,
+    #fb923c
+  );
+}
+
+.project-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 45px #9333ea20;
+}
+
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.project-number {
+  color: #a855f7;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.project-icon {
+  font-size: 35px;
+}
+
+.project-category {
+  color: #db4b9a;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.project-card h3 {
+  font-size: 20px;
+  margin: 12px 0;
+}
+
+.project-description {
+  color: #70677e;
+  font-size: 13px;
+  line-height: 1.8;
+  min-height: 95px;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.project-tags span {
+  padding: 7px 10px;
+  background: #f3e8ff;
+  color: #9333ea;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.project-bottom {
+  border-top: 1px solid #f0dafa;
+  margin-top: 25px;
+  padding-top: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.project-status {
+  color: #81758d;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.project-arrow {
+  color: #9333ea;
+  font-size: 23px;
+}
+
+@media (max-width: 1000px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .projects-section {
+    padding: 70px 6%;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}

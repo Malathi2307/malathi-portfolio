@@ -1,0 +1,16 @@
+@'
+node_modules/
+**/node_modules/
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+dist/
+**/dist/
+*.log
+frontend/public/profile.jpg
+frontend/public/Resume.pdf
+.DS_Store
+Thumbs.db
+'@ | Set-Content -Encoding utf8 .gitignore
