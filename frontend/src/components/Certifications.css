@@ -1,0 +1,107 @@
+
+/* CERTIFICATIONS & ACHIEVEMENTS SECTION */
+
+.certifications-section {
+  padding: 100px 10%;
+  background: #fffaff;
+}
+
+.certifications-grid {
+  width: 100%;
+  max-width: 1150px;
+  margin: 50px auto 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 22px;
+}
+
+.certification-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-width: 0;
+  min-height: 245px;
+  padding: 30px 20px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #f0dafa;
+  border-radius: 22px;
+  box-shadow: 0 8px 25px #9333ea10;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.certification-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px #9333ea20;
+}
+
+.certification-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 65px;
+  margin-bottom: 20px;
+  border-radius: 18px;
+  background: #f3e8ff;
+  font-size: 32px;
+}
+
+.certification-card h3 {
+  color: #30243a;
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0 0 10px;
+}
+
+.certification-card p {
+  color: #81758d;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0 0 12px;
+}
+
+.certification-card strong {
+  display: inline-block;
+  margin-top: auto;
+  padding: 7px 13px;
+  border-radius: 20px;
+  background: #fce7f3;
+  color: #be287c;
+  font-size: 11px;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .certifications-section {
+    padding: 80px 6%;
+  }
+
+  .certifications-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .certifications-section {
+    padding: 65px 6%;
+  }
+
+  .certifications-grid {
+    grid-template-columns: 1fr;
+    max-width: 430px;
+    margin-top: 35px;
+    gap: 18px;
+  }
+
+  .certification-card {
+    min-height: 210px;
+    padding: 25px;
+  }
+}

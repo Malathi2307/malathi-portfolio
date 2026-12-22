@@ -1,6 +1,13 @@
 
 import "./App.css";
 
+// Section CSS files
+import "./components/Projects.css";
+import "./components/Education.css";
+import "./components/Experience.css";
+import "./components/Certifications.css";
+
+// Components
 import About from "./components/About";
 import Skills from "./components/Skills";
 import Experience from "./components/Experience";
@@ -17,7 +24,6 @@ function App() {
 
       {/* Navbar */}
       <nav className="navbar">
-
         <h2 className="logo">
           Malathi<span>.</span>
         </h2>
@@ -36,12 +42,10 @@ function App() {
         <a href="#contact" className="nav-btn">
           Let's Talk ↗
         </a>
-
       </nav>
 
       {/* Hero Section */}
       <section className="hero" id="home">
-
         <div className="hero-content">
 
           <p className="welcome">
@@ -58,16 +62,14 @@ function App() {
               <Typewriter
                 words={[
                   "MERN Stack Developer",
-                  "React Developer",
-                  "Node.js Developer",
-                  "Full Stack Developer"
+                  "React Developer"
                 ]}
                 loop={true}
                 cursor
                 cursorStyle="|"
-                typeSpeed={80}
+                typeSpeed={70}
                 deleteSpeed={40}
-                delaySpeed={1500}
+                delaySpeed={2000}
               />
             </span>
           </h2>
@@ -90,14 +92,13 @@ function App() {
               Contact Me
             </a>
 
-            {/* Resume Download */}
             <a
-              href="/Resume.pdf"
-              download="Malathi_Resume.pdf"
-              className="secondary-btn"
-            >
-              Download Resume ↓
-            </a>
+  href={`${import.meta.env.BASE_URL}Resume.pdf`}
+  download="Malathi_Resume.pdf"
+  className="secondary-btn"
+>
+  Download Resume ↓
+</a>
 
           </div>
 
@@ -124,9 +125,8 @@ function App() {
 
         </div>
 
-        {/* Profile Photo */}
+        {/* Profile Image */}
         <div className="hero-image">
-
           <div className="image-circle">
 
             <img
@@ -148,7 +148,6 @@ function App() {
           </div>
 
         </div>
-
       </section>
 
       {/* Portfolio Sections */}

@@ -1,29 +1,33 @@
 
+/* EDUCATION SECTION */
+
 .education-section {
   padding: 100px 10%;
   background: #fffaff;
 }
 
-.education-grid {
+.education-container {
+  width: 100%;
+  max-width: 1150px;
+  margin: 50px auto 0;
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 30px;
-  margin-top: 50px;
-}
-
-.education-column > h3 {
-  font-size: 22px;
-  margin-bottom: 25px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 25px;
 }
 
 .education-card {
-  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  min-height: 270px;
+  padding: 30px;
+  background: #ffffff;
   border: 1px solid #f0dafa;
-  border-radius: 20px;
-  padding: 28px;
-  margin-bottom: 20px;
-  transition: 0.4s;
+  border-radius: 22px;
   box-shadow: 0 8px 25px #9333ea10;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .education-card:hover {
@@ -32,39 +36,74 @@
 }
 
 .education-icon {
-  font-size: 35px;
+  display: block;
+  font-size: 36px;
+  margin-bottom: 18px;
 }
 
-.education-card h4 {
-  font-size: 19px;
-  margin: 15px 0 8px;
+.education-details {
+  width: 100%;
 }
 
-.education-card h5 {
+.education-details h3 {
+  color: #30243a;
+  font-size: 17px;
+  line-height: 1.5;
+  margin: 0 0 10px;
+}
+
+.education-details h4 {
   color: #9333ea;
   font-size: 14px;
-  margin-bottom: 12px;
+  line-height: 1.6;
+  margin: 0 0 12px;
 }
 
-.education-year {
+.education-details p {
+  color: #81758d;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 8px 0;
+}
+
+.education-details strong {
+  display: inline-block;
   color: #db4b9a;
-  font-size: 13px;
-  font-weight: 600;
+  background: #fce7f3;
+  border-radius: 20px;
+  padding: 7px 13px;
+  margin-top: 8px;
+  font-size: 12px;
 }
 
-.education-card p {
-  color: #70677e;
-  font-size: 13px;
-  line-height: 1.8;
-  margin-top: 12px;
-}
+/* TABLET */
 
-@media (max-width: 700px) {
+@media (max-width: 1000px) {
   .education-section {
-    padding: 70px 6%;
+    padding: 80px 6%;
   }
 
-  .education-grid {
+  .education-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .education-section {
+    padding: 65px 6%;
+  }
+
+  .education-container {
     grid-template-columns: 1fr;
+    max-width: 430px;
+    margin-top: 35px;
+    gap: 18px;
+  }
+
+  .education-card {
+    min-height: auto;
+    padding: 25px;
   }
 }
