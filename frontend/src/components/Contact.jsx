@@ -1,7 +1,6 @@
 
 import { useState } from "react";
 import emailjs from "@emailjs/browser";
-import API from "../services/api";
 import "./Contact.css";
 
 function Contact() {
@@ -31,7 +30,6 @@ function Contact() {
       setStatus("");
       setSuccess(false);
 
-      // Send email using EmailJS
       await emailjs.send(
         "service_7nm99s8",
         "template_esgzsmz",
@@ -41,26 +39,11 @@ function Contact() {
           subject: formData.subject,
           message: formData.message
         },
-        "opQJOFkZEJ1ygkN5J"
+        "YOUR_EMAILJS_PUBLIC_KEY"
       );
-
-      // Try saving the message in the existing database
-      let databaseSaved = false;
-
-      try {
-        await API.post("/contacts", formData);
-        databaseSaved = true;
-      } catch (dbError) {
-        console.error("Database save failed:", dbError);
-      }
 
       setSuccess(true);
-
-      setStatus(
-        databaseSaved
-          ? "Message sent successfully! Thank you for contacting me."
-          : "Email sent successfully! Database save was unsuccessful."
-      );
+      setStatus("Message sent successfully! Thank you for contacting me.");
 
       setFormData({
         name: "",
@@ -73,10 +56,7 @@ function Contact() {
       console.error("EmailJS error:", error);
 
       setSuccess(false);
-      setStatus(
-        "Unable to send message. Please try again."
-      );
-
+      setStatus("Unable to send message. Please try again.");
     } finally {
       setLoading(false);
     }
@@ -155,10 +135,7 @@ function Contact() {
 
         </div>
 
-        <form
-          className="contact-form"
-          onSubmit={handleSubmit}
-        >
+        <form className="contact-form" onSubmit={handleSubmit}>
 
           <input
             type="text"
